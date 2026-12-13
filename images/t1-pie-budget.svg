@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="520" viewBox="0 0 780 520" role="img">
+<title>How Port Linden spent its municipal budget</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#1f2937">
+<text x="390" y="28" text-anchor="middle" font-size="16" font-weight="700">How Port Linden spent its municipal budget</text>
+<text x="168" y="58" text-anchor="middle" font-size="16" font-weight="700">2010</text>
+<path d="M 168 176 L 168 74 A 102 102 0 0 1 260.292359351534 219.4294877396374 Z" fill="#1d4e89" stroke="#ffffff" stroke-width="2"/>
+<text x="221.39529800874743" y="146.11431348552827" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">32%</text>
+<path d="M 168 176 L 260.292359351534 219.4294877396374 A 102 102 0 0 1 142.6336315091848 274.79548243512033 Z" fill="#0f766e" stroke="#ffffff" stroke-width="2"/>
+<text x="194.92628239857518" y="237.22126279795108" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">22%</text>
+<path d="M 168 176 L 142.6336315091848 274.79548243512033 A 102 102 0 0 1 67.80670042567375 195.1128940877439 Z" fill="#c2410c" stroke="#ffffff" stroke-width="2"/>
+<text x="121.90002400186992" y="223.29075897893026" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">18%</text>
+<path d="M 168 176 L 67.80670042567375 195.1128940877439 A 102 102 0 0 1 81.87855159879447 121.34566691214232 Z" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<text x="105.88015426391773" y="168.15000566559877" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">12%</text>
+<path d="M 168 176 L 81.87855159879447 121.34566691214232 A 102 102 0 0 1 167.99999999999997 74 Z" fill="#a8a29e" stroke="#ffffff" stroke-width="2"/>
+<text x="137.53389764980753" y="124.58236555402607" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">16%</text>
+<rect x="98" y="318" width="14" height="14" fill="#1d4e89"/>
+<text x="120" y="330" font-size="14">Education  32%</text>
+<rect x="98" y="346" width="14" height="14" fill="#0f766e"/>
+<text x="120" y="358" font-size="14">Health  22%</text>
+<rect x="98" y="374" width="14" height="14" fill="#c2410c"/>
+<text x="120" y="386" font-size="14">Transport  18%</text>
+<rect x="98" y="402" width="14" height="14" fill="#7c3aed"/>
+<text x="120" y="414" font-size="14">Housing  12%</text>
+<rect x="98" y="430" width="14" height="14" fill="#a8a29e"/>
+<text x="120" y="442" font-size="14">Other  16%</text>
+<text x="568" y="58" text-anchor="middle" font-size="16" font-weight="700">2024</text>
+<path d="M 568 176 L 568 74 A 102 102 0 0 1 669.1956995340768 188.78398982355904 Z" fill="#1d4e89" stroke="#ffffff" stroke-width="2"/>
+<text x="615.4370240434303" y="138.17863763693225" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">27%</text>
+<path d="M 568 176 L 669.1956995340768 188.78398982355904 A 102 102 0 0 1 530.4512956261628 270.83720156060167 Z" fill="#0f766e" stroke="#ffffff" stroke-width="2"/>
+<text x="600.1917791320535" y="234.4333257877294" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">29%</text>
+<path d="M 568 176 L 530.4512956261628 270.83720156060167 A 102 102 0 0 1 469.20451756487967 201.3663684908152 Z" fill="#c2410c" stroke="#ffffff" stroke-width="2"/>
+<text x="520.5629759565697" y="221.82136236306775" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">15%</text>
+<path d="M 568 176 L 469.20451756487967 201.3663684908152 A 102 102 0 0 1 502.9827530456337 97.40764923686949 Z" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<text x="507.8551859094945" y="160.45776527572832" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">18%</text>
+<path d="M 568 176 L 502.9827530456337 97.40764923686949 A 102 102 0 0 1 568 74 Z" fill="#a8a29e" stroke="#ffffff" stroke-width="2"/>
+<rect x="498" y="318" width="14" height="14" fill="#1d4e89"/>
+<text x="520" y="330" font-size="14">Education  27%</text>
+<rect x="498" y="346" width="14" height="14" fill="#0f766e"/>
+<text x="520" y="358" font-size="14">Health  29%</text>
+<rect x="498" y="374" width="14" height="14" fill="#c2410c"/>
+<text x="520" y="386" font-size="14">Transport  15%</text>
+<rect x="498" y="402" width="14" height="14" fill="#7c3aed"/>
+<text x="520" y="414" font-size="14">Housing  18%</text>
+<rect x="498" y="430" width="14" height="14" fill="#a8a29e"/>
+<text x="520" y="442" font-size="14">Other  11%</text>
+<text x="390" y="508" text-anchor="middle" font-size="12" fill="#64748b">Figures are percentages of the total.</text>
+</g>
+</svg>

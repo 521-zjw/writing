@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="460" viewBox="0 0 740 460" role="img">
+<title>Electricity generation in two regions of Maren, 2023</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#1f2937">
+<text x="370" y="28" text-anchor="middle" font-size="16" font-weight="700">Electricity generation in two regions of Maren, 2023</text>
+<rect x="72" y="58" width="644" height="292" fill="#f8fafc"/>
+<line x1="72" y1="350" x2="716" y2="350" stroke="#e2e8f0"/>
+<text x="62" y="354" text-anchor="end" font-size="12" fill="#475569">0</text>
+<line x1="72" y1="320.8" x2="716" y2="320.8" stroke="#e2e8f0"/>
+<text x="62" y="324.8" text-anchor="end" font-size="12" fill="#475569">5</text>
+<line x1="72" y1="291.6" x2="716" y2="291.6" stroke="#e2e8f0"/>
+<text x="62" y="295.6" text-anchor="end" font-size="12" fill="#475569">10</text>
+<line x1="72" y1="262.4" x2="716" y2="262.4" stroke="#e2e8f0"/>
+<text x="62" y="266.4" text-anchor="end" font-size="12" fill="#475569">15</text>
+<line x1="72" y1="233.2" x2="716" y2="233.2" stroke="#e2e8f0"/>
+<text x="62" y="237.2" text-anchor="end" font-size="12" fill="#475569">20</text>
+<line x1="72" y1="204" x2="716" y2="204" stroke="#e2e8f0"/>
+<text x="62" y="208" text-anchor="end" font-size="12" fill="#475569">25</text>
+<line x1="72" y1="174.8" x2="716" y2="174.8" stroke="#e2e8f0"/>
+<text x="62" y="178.8" text-anchor="end" font-size="12" fill="#475569">30</text>
+<line x1="72" y1="145.60000000000002" x2="716" y2="145.60000000000002" stroke="#e2e8f0"/>
+<text x="62" y="149.60000000000002" text-anchor="end" font-size="12" fill="#475569">35</text>
+<line x1="72" y1="116.39999999999998" x2="716" y2="116.39999999999998" stroke="#e2e8f0"/>
+<text x="62" y="120.39999999999998" text-anchor="end" font-size="12" fill="#475569">40</text>
+<line x1="72" y1="87.19999999999999" x2="716" y2="87.19999999999999" stroke="#e2e8f0"/>
+<text x="62" y="91.19999999999999" text-anchor="end" font-size="12" fill="#475569">45</text>
+<line x1="72" y1="58" x2="716" y2="58" stroke="#e2e8f0"/>
+<text x="62" y="62" text-anchor="end" font-size="12" fill="#475569">50</text>
+<line x1="72" y1="58" x2="72" y2="350" stroke="#94a3b8"/>
+<line x1="72" y1="350" x2="716" y2="350" stroke="#94a3b8"/>
+<text transform="rotate(-90 18 204)" x="18" y="204" text-anchor="middle" font-size="12" fill="#475569">Percentage of electricity</text>
+<rect x="135" y="186.48" width="36" height="163.52" fill="#475569" rx="2"/>
+<text x="153" y="182.48" text-anchor="middle" font-size="11" fill="#334155">28</text>
+<rect x="175" y="151.44" width="36" height="198.56" fill="#1d4e89" rx="2"/>
+<text x="193" y="147.44" text-anchor="middle" font-size="11" fill="#334155">34</text>
+<rect x="215" y="244.88" width="36" height="105.12" fill="#d97706" rx="2"/>
+<text x="233" y="240.88" text-anchor="middle" font-size="11" fill="#334155">18</text>
+<rect x="255" y="279.92" width="36" height="70.07999999999998" fill="#0f766e" rx="2"/>
+<text x="273" y="275.92" text-anchor="middle" font-size="11" fill="#334155">12</text>
+<rect x="295" y="303.28" width="36" height="46.72000000000003" fill="#a8a29e" rx="2"/>
+<text x="313" y="299.28" text-anchor="middle" font-size="11" fill="#334155">8</text>
+<text x="233" y="372" text-anchor="middle" font-size="13">Coastal Region</text>
+<rect x="457" y="110.56" width="36" height="239.44" fill="#475569" rx="2"/>
+<text x="475" y="106.56" text-anchor="middle" font-size="11" fill="#334155">41</text>
+<rect x="497" y="285.76" width="36" height="64.24000000000001" fill="#1d4e89" rx="2"/>
+<text x="515" y="281.76" text-anchor="middle" font-size="11" fill="#334155">11</text>
+<rect x="537" y="221.52" width="36" height="128.48" fill="#d97706" rx="2"/>
+<text x="555" y="217.52" text-anchor="middle" font-size="11" fill="#334155">22</text>
+<rect x="577" y="239.04" width="36" height="110.96000000000001" fill="#0f766e" rx="2"/>
+<text x="595" y="235.04" text-anchor="middle" font-size="11" fill="#334155">19</text>
+<rect x="617" y="309.12" width="36" height="40.879999999999995" fill="#a8a29e" rx="2"/>
+<text x="635" y="305.12" text-anchor="middle" font-size="11" fill="#334155">7</text>
+<text x="555" y="372" text-anchor="middle" font-size="13">Inland Region</text>
+<rect x="20" y="416" width="14" height="14" fill="#475569"/>
+<text x="38" y="428" font-size="12">Gas</text>
+<rect x="160" y="416" width="14" height="14" fill="#1d4e89"/>
+<text x="178" y="428" font-size="12">Wind</text>
+<rect x="300" y="416" width="14" height="14" fill="#d97706"/>
+<text x="318" y="428" font-size="12">Solar</text>
+<rect x="440" y="416" width="14" height="14" fill="#0f766e"/>
+<text x="458" y="428" font-size="12">Hydro</text>
+<rect x="580" y="416" width="14" height="14" fill="#a8a29e"/>
+<text x="598" y="428" font-size="12">Other</text>
+</g>
+</svg>

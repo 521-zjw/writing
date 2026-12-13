@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340" role="img">
+<title>Evening-class enrolments at Elwick Community College</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#1f2937">
+<text x="360" y="32" text-anchor="middle" font-size="16" font-weight="700">Evening-class enrolments at Elwick Community College</text>
+<rect x="30" y="112" width="660" height="48" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="46" y="142" text-anchor="start" font-size="15">Cookery</text>
+<text x="360" y="142" text-anchor="middle" font-size="15">240</text>
+<text x="580" y="142" text-anchor="middle" font-size="15">310</text>
+<rect x="30" y="160" width="660" height="48" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="46" y="190" text-anchor="start" font-size="15">Basic coding</text>
+<text x="360" y="190" text-anchor="middle" font-size="15">90</text>
+<text x="580" y="190" text-anchor="middle" font-size="15">420</text>
+<rect x="30" y="208" width="660" height="48" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="46" y="238" text-anchor="start" font-size="15">Foreign languages</text>
+<text x="360" y="238" text-anchor="middle" font-size="15">380</text>
+<text x="580" y="238" text-anchor="middle" font-size="15">290</text>
+<rect x="30" y="256" width="660" height="48" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="46" y="286" text-anchor="start" font-size="15">Car maintenance</text>
+<text x="360" y="286" text-anchor="middle" font-size="15">150</text>
+<text x="580" y="286" text-anchor="middle" font-size="15">130</text>
+<rect x="30" y="64" width="660" height="48" fill="#16324f"/>
+<text x="46" y="94" text-anchor="start" font-size="14" font-weight="700" fill="#ffffff">Evening class</text>
+<text x="360" y="94" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">2019</text>
+<text x="580" y="94" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">2025</text>
+</g>
+</svg>

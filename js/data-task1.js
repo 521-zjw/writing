@@ -1,0 +1,503 @@
+var TASK1 = [
+  {
+    id: "t1-line-libraries",
+    task: 1,
+    type: "line",
+    typeLabel: "折线图",
+    title: "里弗顿市：到馆与电子借阅",
+    minutes: 20,
+    minWords: 150,
+    timeAdvice: "You should spend about 20 minutes on this task.",
+    prompt: "The line graph below shows the number of visits to public libraries and the number of e-book loans in the city of Riverton between 2016 and 2024.",
+    instruction: "Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    image: "images/t1-line-libraries.svg",
+    alt: "Line graph comparing library visits and e-book loans in Riverton from 2016 to 2024",
+    approach: "这是双线图，单位是千，所以正文里写成 92,000 这种完整数字更清楚。\n\n不要逐点报流水账。第一句改写题目，第二句写总览：到馆人次先降后只回升一部分，电子借阅一路上升，并在 2020 年超过到馆人次。\n\n主体可以按时间切。2016 到 2020 写交叉：起点 92,000 对 18,000，2020 年分别是 61,000 和 74,000。2020 到 2024 写到馆回升到 78,000，但仍低于起点；电子借阅增速变慢，终点是 88,000。\n\n比较放在同一句里，用 while 或 whereas。图上没有原因，不要写疫情或政策。",
+    band6: "The line graph shows library visits and e-book loans in Riverton from 2016 to 2024. The figures are given in thousands.\n\nOverall, library visits decreased and then went up a little, while e-book loans increased throughout the period. In 2024, e-book loans were higher than visits.\n\nIn 2016, there were 92,000 library visits, but only 18,000 e-book loans. Visits then fell to 84,000 in 2018 and dropped to 61,000 in 2020. In the same years, e-book loans rose to 35,000 and then to 74,000. So in 2020, e-book loans became higher than visits.\n\nAfter that, library visits increased to 70,000 in 2022 and 78,000 in 2024. However, this was still lower than in 2016. E-book loans also increased, but the rise was smaller. They reached 81,000 in 2022 and 88,000 in 2024. At the end, loans were higher than visits by 10,000. The graph therefore shows a switch towards electronic borrowing, even though visits recovered after the low point in 2020.",
+    bandHigh: "The line graph compares public-library visits in Riverton with e-book loans between 2016 and 2024. Both figures are measured in thousands.\n\nOverall, visits fell sharply and then recovered only part of the loss, whereas e-book loans rose throughout and overtook visits in 2020. By the end of the period, electronic borrowing was the larger figure.\n\nLibrary visits began at 92,000, the highest point on the graph. They slipped to 84,000 in 2018 before dropping to a low of 61,000 in 2020. After that, the number turned upwards, reaching 70,000 in 2022 and 78,000 in 2024, although it remained well below the 2016 level.\n\nE-book loans moved in the opposite direction. From 18,000 in 2016 they climbed to 35,000 in 2018 and then to 74,000 in 2020, passing physical visits. Growth then slowed, with loans rising to 81,000 and finally 88,000. Thus the early gap, when visits were far higher, had been reversed.",
+    patterns: [
+      { en: "Overall, A fell and then partly recovered, whereas B rose throughout.", zh: "总览：A 先降后只回升一部分，而 B 一直上升。" },
+      { en: "A began at X, the highest point, before dropping to a low of Y.", zh: "起点、最高点和最低点放在一句里。" },
+      { en: "B overtook A in 2020.", zh: "写两条线的交叉，用 overtook。" },
+      { en: "Growth then slowed, with the figure rising from X to Y.", zh: "后半段增速变慢，用 with 补数字。" },
+      { en: "By the end of the period, B was the larger figure.", zh: "结尾比较谁更高，不必把每个点再报一遍。" }
+    ],
+    lexis: [
+      { en: "overtake", zh: "追上并超过", ex: "E-book loans overtook library visits in 2020." },
+      { en: "slip", zh: "小幅下降", ex: "Visits slipped from 92,000 to 84,000." },
+      { en: "a low of", zh: "低点为", ex: "Visits fell to a low of 61,000." },
+      { en: "recover part of the loss", zh: "挽回部分跌幅", ex: "Visits recovered only part of the loss." },
+      { en: "the opposite direction", zh: "相反方向", ex: "Loans moved in the opposite direction." },
+      { en: "climb", zh: "攀升", ex: "Loans climbed to 74,000." },
+      { en: "slow", zh: "放缓", ex: "Growth then slowed." },
+      { en: "measured in thousands", zh: "以千为单位", ex: "Both figures are measured in thousands." }
+    ],
+    coverage: [
+      { label: "到馆人次", terms: ["visit", "visits"] },
+      { label: "到馆下降", terms: ["fell", "dropped", "decreased", "decline", "slipped"] },
+      { label: "到馆后来回升", terms: ["recover", "went up", "increased to 70", "turned upwards", "rose again", "went up again"] },
+      { label: "电子借阅上升", terms: ["e-book", "ebook", "loan"] },
+      { label: "2020 年前后超过", terms: ["2020", "overtook", "higher than visit", "passing", "became higher"] },
+      { label: "关键数字", terms: ["92,000", "92000", "61,000", "61000", "88,000", "88000"] }
+    ]
+  },
+  {
+    id: "t1-line-commute",
+    task: 1,
+    type: "line",
+    typeLabel: "折线图",
+    title: "三座城市的通勤时间",
+    minutes: 20,
+    minWords: 150,
+    timeAdvice: "You should spend about 20 minutes on this task.",
+    prompt: "The line graph below shows the average commuting time, in minutes, in three cities — Halebridge, Northfen and Calderside — from 2005 to 2025.",
+    instruction: "Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    image: "images/t1-line-commute.svg",
+    alt: "Line graph of average commuting time in Halebridge, Northfen and Calderside from 2005 to 2025",
+    approach: "三条线方向不同，总览就写方向，不要写原因。\n\nHalebridge 从 28 分钟升到 45 分钟，后半段超过 Northfen。Northfen 从 41 分钟降到 33 分钟，是唯一下降的城市。Calderside 一直最低，从 22 分钟缓升到 29 分钟，中间 2020 年曾略降到 26 分钟。\n\n主体一段写 Halebridge 和 Northfen 的交叉，一段写 Calderside，并在结尾比较三座城市 2025 年的差距。交叉发生在 2015 到 2020 之间：2015 年还是 36 对 38，2020 年已是 42 对 35。",
+    band6: "The line graph compares the average commuting time in Halebridge, Northfen and Calderside between 2005 and 2025. The time is shown in minutes.\n\nOverall, commuting in Halebridge became longer, while commuting in Northfen became shorter. Calderside had the shortest time in every year, and it rose only a little.\n\nIn 2005, people in Northfen spent 41 minutes commuting, compared with 28 minutes in Halebridge and 22 minutes in Calderside. After that, the Halebridge figure increased. It was 31 minutes in 2010, 36 minutes in 2015, 42 minutes in 2020 and 45 minutes in 2025. Northfen moved the other way, from 41 minutes to 33 minutes.\n\nCalderside increased from 22 minutes to 29 minutes, with a small fall between 2015 and 2020. In 2025, Halebridge had the longest commute. The gap between Halebridge and Calderside was wider than in 2005. Halebridge rose in every period shown, while Northfen moved gradually in the opposite direction.",
+    bandHigh: "The graph shows how long an average commute took in Halebridge, Northfen and Calderside between 2005 and 2025.\n\nOverall, Halebridge changed from a fairly short commute to the longest of the three, whereas Northfen's journey time fell steadily. Calderside remained the quickest throughout, despite a modest rise.\n\nHalebridge started at 28 minutes and climbed without a break, passing 36 minutes in 2015 and finishing at 45 minutes. Northfen did the reverse: its commute edged down from 41 minutes in 2005 to 33 minutes in 2025. Halebridge therefore overtook Northfen between 2015 and 2020, when the figures were 36 and 38 minutes and then 42 and 35 minutes.\n\nCalderside rose from 22 minutes to 27 minutes by 2015, dipped to 26 minutes in 2020, and ended at 29 minutes. By 2025 the gap between the slowest and fastest city, Halebridge and Calderside, was 16 minutes, compared with 13 minutes at the start.",
+    patterns: [
+      { en: "Overall, A became the longest, whereas B fell steadily.", zh: "总览用方向词，点出谁变成最长。" },
+      { en: "A overtook B between 2015 and 2020.", zh: "交叉不必猜精确年份，写在哪两年之间。" },
+      { en: "C remained the quickest throughout, despite a modest rise.", zh: "despite 用来写“虽然升了一点，但仍然最低”。" },
+      { en: "The gap between A and C widened from X minutes to Y minutes.", zh: "结尾比较差距变化，比再报一遍所有点更有总结性。" },
+      { en: "B did the reverse, edging down from X to Y.", zh: "edge down 表示很小幅度的下降。" }
+    ],
+    lexis: [
+      { en: "commute", zh: "通勤", ex: "The average commute took 45 minutes." },
+      { en: "steadily", zh: "稳定地", ex: "Northfen's journey time fell steadily." },
+      { en: "overtake", zh: "超过", ex: "Halebridge overtook Northfen after 2015." },
+      { en: "edge down", zh: "缓缓下降", ex: "The figure edged down from 41 to 33 minutes." },
+      { en: "dip", zh: "短暂下降", ex: "Calderside dipped to 26 minutes in 2020." },
+      { en: "throughout", zh: "在整个期间", ex: "Calderside remained the quickest throughout." },
+      { en: "modest", zh: "幅度不大的", ex: "There was only a modest rise." },
+      { en: "gap", zh: "差距", ex: "The gap widened to 16 minutes." }
+    ],
+    coverage: [
+      { label: "Halebridge 变长", terms: ["Halebridge", "45"] },
+      { label: "Northfen 变短", terms: ["Northfen", "33"] },
+      { label: "Calderside 仍然较短", terms: ["Calderside", "22"] },
+      { label: "谁超过谁", terms: ["overtook", "longest", "higher than Northfen"] },
+      { label: "单位是分钟", terms: ["minute", "minutes"] }
+    ]
+  },
+  {
+    id: "t1-bar-hours",
+    task: 1,
+    type: "bar",
+    typeLabel: "柱状图",
+    title: "西米尔：不同年龄的每周用时",
+    minutes: 20,
+    minWords: 150,
+    timeAdvice: "You should spend about 20 minutes on this task.",
+    prompt: "The bar chart below shows how many hours per week people in four age groups in Westmere spent on paid work, exercise and online video in 2024.",
+    instruction: "Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    image: "images/t1-bar-hours.svg",
+    alt: "Grouped bar chart of weekly hours on paid work, exercise and online video by age in Westmere in 2024",
+    approach: "分组柱状图先找每组里谁最高，再找同一项目随年龄怎么变。\n\n总览可以是：26 到 60 岁的人大部分时间在有偿工作；16 到 25 岁看在线视频明显更多；61 岁以上工作时间很少，锻炼反而是四组里最高。\n\n不要把 12 个数字全写进总览。主体一段写 paid work（22、38、35、8），一段比较 exercise 和 online video。锻炼的数字都很小，16 到 60 岁只有 3 到 4 小时，61 岁以上是 6 小时。视频是 14、8、7、10。\n\n这是 2024 年的截面，没有时间变化，不要写 increased over the years。",
+    band6: "The bar chart shows how many hours people in Westmere spent each week on paid work, exercise and online video in 2024. There are four age groups.\n\nOverall, paid work took the most hours for people aged 16 to 60, while people aged 61 and over worked much less. Young people spent more time on online video than older working adults. Exercise was low in every group.\n\nPeople aged 26 to 40 did 38 hours of paid work, and those aged 41 to 60 did 35 hours. The 16 to 25 group did 22 hours, but the oldest group did only 8 hours. By contrast, exercise was only 4 hours, 3 hours and 4 hours for the three younger groups, and 6 hours for people aged 61 and over.\n\nOnline video was highest for 16 to 25-year-olds, at 14 hours. It was 8 hours for ages 26 to 40, 7 hours for ages 41 to 60, and 10 hours for the oldest group. So older people watched more video than the middle groups, but less than the youngest group.",
+    bandHigh: "The chart compares weekly hours spent on paid work, exercise and online video by four age groups in Westmere in 2024.\n\nOverall, paid work dominated the schedules of people aged 26 to 60, whereas the youngest group split their time more evenly between work and online video. Exercise occupied only a few hours in every group, although it was highest after the age of 60.\n\nPaid work peaked at 38 hours among 26- to 40-year-olds and was almost as high, at 35 hours, for those aged 41 to 60. Teenagers and young adults averaged 22 hours, while people aged 61 and over did only 8 hours.\n\nThe pattern for online video was different. It was highest at 14 hours for the 16–25 group, fell to 8 and then 7 hours in the two middle groups, and rose again to 10 hours among the oldest residents. Exercise never exceeded 6 hours: the figures were 4, 3 and 4 hours for the three younger groups, and 6 hours for those aged 61 and over. In short, long working hours and screen time traded places across the life course, but exercise stayed marginal.",
+    patterns: [
+      { en: "Overall, A dominated the hours of group X, whereas group Y split time between A and B.", zh: "总览写谁占主导，不要十二个数字一起上。" },
+      { en: "A peaked at X hours among people aged 26 to 40.", zh: "peak at 用来写柱子里的最高值。" },
+      { en: "The pattern for B was different.", zh: "换一个项目时，用这句话另起比较。" },
+      { en: "B never exceeded X hours.", zh: "一组都很小的数字，用 never exceeded 概括。" },
+      { en: "In short, A and B traded places across the age groups.", zh: "最后一句收束对比，而不是再列表。" }
+    ],
+    lexis: [
+      { en: "paid work", zh: "有偿工作", ex: "Paid work peaked at 38 hours." },
+      { en: "age group", zh: "年龄组", ex: "The oldest age group worked only 8 hours." },
+      { en: "dominate", zh: "占主要部分", ex: "Work dominated the middle groups." },
+      { en: "peak at", zh: "在……达到峰值", ex: "Video peaked at 14 hours." },
+      { en: "on average", zh: "平均", ex: "Young adults averaged 22 hours of work." },
+      { en: "by contrast", zh: "相比之下", ex: "By contrast, exercise was only 3 hours." },
+      { en: "never exceed", zh: "从未超过", ex: "Exercise never exceeded 6 hours." },
+      { en: "marginal", zh: "占比很小", ex: "Exercise stayed marginal." }
+    ],
+    coverage: [
+      { label: "有偿工作", terms: ["paid work", "work"] },
+      { label: "锻炼", terms: ["exercise"] },
+      { label: "在线视频", terms: ["video", "online"] },
+      { label: "中年工作时间长", terms: ["38", "35"] },
+      { label: "老年人工作少", terms: ["61", "8"] },
+      { label: "年轻人视频更多", terms: ["14", "16"] }
+    ]
+  },
+  {
+    id: "t1-bar-electricity",
+    task: 1,
+    type: "bar",
+    typeLabel: "柱状图",
+    title: "马伦两地区的发电来源",
+    minutes: 20,
+    minWords: 150,
+    timeAdvice: "You should spend about 20 minutes on this task.",
+    prompt: "The bar chart below shows the percentage of electricity generated from five sources in the Coastal Region and the Inland Region of Maren in 2023.",
+    instruction: "Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    image: "images/t1-bar-electricity.svg",
+    alt: "Grouped bar chart of electricity sources in the Coastal and Inland regions of Maren in 2023",
+    approach: "百分比柱状图，两个地区、五种来源，各自加起来是 100%。正文用 percent，不要写成人数。\n\n总览抓最大的反差：沿海风电最高，占 34%；内陆天然气最高，占 41%，风电只有 11%。太阳能两边接近，沿海 18%，内陆 22%。水电是内陆更高，19% 对 12%。Other 两边都不到一成。\n\n不必五对五全部平铺。可以先写各地区的首要来源，再写太阳能和水电这种差距较小或方向相反的项目。没有年份变化，不要写 rose 或 fell。",
+    band6: "The bar chart compares the sources of electricity in the Coastal Region and the Inland Region of Maren in 2023. The figures are percentages.\n\nOverall, wind was the main source on the coast, while gas was the main source inland. Solar power was important in both regions. Other sources were the smallest category in both places.\n\nIn the Coastal Region, wind provided 34% of electricity and gas provided 28%. Solar accounted for 18%, hydro for 12%, and other sources for 8%. In the Inland Region, gas was much higher, at 41%, but wind was only 11%.\n\nSolar power inland was 22%, which was a little higher than the coastal figure. Hydro was also higher inland, at 19%, compared with 12% on the coast. Other sources were similar, at 7% inland and 8% on the coast. So the biggest difference between the regions was the share of wind and gas. The other three sources were much closer, and none of them changed which region used more electricity overall.",
+    bandHigh: "The chart shows the share of electricity generated from five sources in Maren's Coastal and Inland regions in 2023.\n\nOverall, the coast relied most on wind, whereas inland generation was dominated by gas. Solar made up a similar share in both regions, and the residual category called other was small everywhere.\n\nOn the coast, wind supplied 34% of electricity, ahead of gas at 28%. Solar contributed 18%, hydro 12% and other sources 8%. Inland, the ranking was quite different: gas alone produced 41%, while wind contributed only 11%.\n\nThe remaining sources did not follow one pattern. Solar was slightly higher inland, at 22% rather than 18%, and hydro was also higher away from the coast, at 19% compared with 12%. Other sources stayed almost level, at 8% on the coast and 7% inland. The contrast between the regions was therefore concentrated in wind and gas, not spread evenly across every source.",
+    patterns: [
+      { en: "Overall, A relied most on wind, whereas B was dominated by gas.", zh: "总览只写两个地区各自的首要来源。" },
+      { en: "X supplied 34% of electricity, ahead of Y at 28%.", zh: "ahead of 用来写同一地区内的第一和第二。" },
+      { en: "Inland, the ranking was quite different.", zh: "转到另一个地区时，先说排序变了。" },
+      { en: "The contrast was concentrated in wind and gas.", zh: "结尾指出差异集中在哪两项，而不是五项都很大。" },
+      { en: "Solar was slightly higher inland, at 22% rather than 18%.", zh: "rather than 适合差距不大的一对数字。" }
+    ],
+    lexis: [
+      { en: "account for", zh: "占……比例", ex: "Wind accounted for 34% of electricity." },
+      { en: "share", zh: "份额", ex: "Gas had the largest share inland." },
+      { en: "rely on", zh: "依赖", ex: "The coast relied most on wind." },
+      { en: "dominate", zh: "占主导", ex: "Gas dominated inland generation." },
+      { en: "ahead of", zh: "高于、领先于", ex: "Wind was ahead of gas on the coast." },
+      { en: "compared with", zh: "与……相比", ex: "Hydro was 19% inland, compared with 12% on the coast." },
+      { en: "almost level", zh: "几乎持平", ex: "Other sources were almost level." },
+      { en: "residual", zh: "其余的", ex: "The residual category was small." }
+    ],
+    coverage: [
+      { label: "沿海与内陆", terms: ["coast", "inland"] },
+      { label: "风电", terms: ["wind"] },
+      { label: "天然气", terms: ["gas"] },
+      { label: "百分比", terms: ["%", "percent", "percentage"] },
+      { label: "主要反差", terms: ["34", "41", "11"] }
+    ]
+  },
+  {
+    id: "t1-pie-budget",
+    task: 1,
+    type: "pie",
+    typeLabel: "饼图",
+    title: "波特林登的市政开支",
+    minutes: 20,
+    minWords: 150,
+    timeAdvice: "You should spend about 20 minutes on this task.",
+    prompt: "The pie charts below show how the municipal budget of Port Linden was spent in 2010 and 2024.",
+    instruction: "Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    image: "images/t1-pie-budget.svg",
+    alt: "Pie charts of Port Linden municipal spending in 2010 and 2024",
+    approach: "两个饼图比的是比例，不是金额。总览写最大项怎么换位，以及升得最多和降得最多的类别。\n\n2010 年教育最高，占 32%，然后是医疗 22%、交通 18%、其他 16%、住房 12%。2024 年医疗升到 29%，变成最大项；教育降到 27%，仍是第二。住房从 12% 升到 18%，交通从 18% 降到 15%，其他从 16% 降到 11%。\n\n一段写教育和医疗的换位，一段写住房、交通和其他。可以说 housing saw the largest rise。不要发明预算总额，图里没有。",
+    band6: "The pie charts show how Port Linden spent its municipal budget in 2010 and 2024. The figures are percentages of the total budget.\n\nOverall, education was the largest item in 2010, but health became the largest item in 2024. Housing took a bigger share, while transport and other spending took a smaller share.\n\nIn 2010, education accounted for 32% of the budget and health accounted for 22%. Transport was 18%, other spending was 16%, and housing was 12%. In 2024, health rose to 29% and education fell to 27%. Health was therefore just ahead of education.\n\nHousing increased from 12% to 18%. Transport decreased from 18% to 15%, and other spending decreased from 16% to 11%. The change in housing was bigger than the change in transport. Education was still a major cost, but it was no longer the top category. Health and housing together took a clearly larger share of the 2024 budget than they had in 2010.",
+    bandHigh: "The charts compare the proportion of Port Linden's municipal budget spent on five areas in 2010 and 2024.\n\nOverall, health overtook education as the largest category, while housing also gained share. Transport and the residual group called other both shrank.\n\nIn 2010 education took 32% of spending, well ahead of health at 22%. Transport accounted for 18%, other items for 16% and housing for 12%. By 2024 the order at the top had changed: health rose to 29% and education fell to 27%, so the two were close, with health slightly larger.\n\nElsewhere, housing climbed from 12% to 18%, the biggest rise on the charts. Transport slipped from 18% to 15%, and other spending fell from 16% to 11%. Port Linden therefore directed a larger slice of the budget towards health and housing, and a smaller slice towards transport and miscellaneous costs. Education remained close to health, so the top of the budget was shared rather than dominated by one service.",
+    patterns: [
+      { en: "Overall, A overtook B as the largest category.", zh: "双饼图的总览优先写最大项是否换位。" },
+      { en: "In 2010 A took 32%, well ahead of B at 22%.", zh: "well ahead of 表示当时领先较多。" },
+      { en: "By 2024 the order at the top had changed.", zh: "用 order 概括排序变化，再补两个数字。" },
+      { en: "Housing climbed from 12% to 18%, the biggest rise.", zh: "点出升幅最大的一项。" },
+      { en: "A larger slice went to X, and a smaller slice to Y.", zh: "slice 就是份额，适合饼图结尾。" }
+    ],
+    lexis: [
+      { en: "proportion", zh: "比例", ex: "The charts compare the proportion spent on five areas." },
+      { en: "account for", zh: "占", ex: "Education accounted for 32%." },
+      { en: "the largest item", zh: "最大的一项", ex: "Health became the largest item." },
+      { en: "overtake", zh: "超过", ex: "Health overtook education." },
+      { en: "gain share", zh: "份额上升", ex: "Housing gained share." },
+      { en: "shrink", zh: "变小", ex: "Transport shrank from 18% to 15%." },
+      { en: "slice", zh: "一份、份额", ex: "A larger slice went to health." },
+      { en: "miscellaneous", zh: "杂项", ex: "Miscellaneous costs fell to 11%." }
+    ],
+    coverage: [
+      { label: "教育", terms: ["education"] },
+      { label: "医疗", terms: ["health"] },
+      { label: "住房", terms: ["housing"] },
+      { label: "两年对比", terms: ["2010", "2024"] },
+      { label: "最大项变化", terms: ["largest", "overtook", "ahead"] },
+      { label: "关键比例", terms: ["32", "29", "27"] }
+    ]
+  },
+  {
+    id: "t1-pie-land",
+    task: 1,
+    type: "pie",
+    typeLabel: "饼图",
+    title: "格林埃克岛的土地用途",
+    minutes: 20,
+    minWords: 150,
+    timeAdvice: "You should spend about 20 minutes on this task.",
+    prompt: "The pie charts below show the proportion of land on Greenacre Island used for five purposes in 1995 and 2025.",
+    instruction: "Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    image: "images/t1-pie-land.svg",
+    alt: "Pie charts of land use on Greenacre Island in 1995 and 2025",
+    approach: "比 1995 和 2025 的土地比例。总览：农田和森林大幅缩小，住房和工业扩大，农田不再占一半以上。\n\n1995 年农田 55%，森林 25%，住房只有 8%，未利用 7%，工业 5%。2025 年农田 30%，住房 28%，几乎并列；森林 18%，工业 14%，未利用 10%。\n\n住房从 8% 到 28% 是最醒目的上升。工业大约变成原来的三倍，但不要写精确到“2.8 倍”除非你想算。可以说 roughly three times the 1995 share。未利用土地变化最小。\n\n不要写成地图题，也不要发明岛上新增了哪条路。",
+    band6: "The pie charts show how land on Greenacre Island was used in 1995 and 2025. There are five categories, and the units are percentages.\n\nOverall, farmland and forest took less of the island in 2025 than in 1995. Housing and industry took more. Farmland was still the largest category, but only by a small margin.\n\nIn 1995, farmland covered 55% of the land and forest covered 25%. Housing was 8%, unused land was 7%, and industry was 5%. By 2025, farmland had fallen to 30% and forest had fallen to 18%.\n\nHousing rose to 28%, so it was almost as large as farmland. Industry rose to 14%, and unused land rose to 10%. The biggest change was in housing. Industry also grew, while the change in unused land was smaller. In 1995, farmland and forest together made up most of the island, but by 2025 housing had become almost as large as farmland.",
+    bandHigh: "The charts illustrate the share of Greenacre Island given to five land uses in 1995 and 2025.\n\nOverall, farmland and forest contracted sharply, while housing and industry expanded. Farmland was no longer the dominant use by a wide margin, and unused land remained the smallest or nearly the smallest slice.\n\nIn 1995 farmland occupied 55% of the island and forest a further 25%, so together they covered four-fifths of the land. Housing, unused land and industry were minor uses, at 8%, 7% and 5% respectively.\n\nThirty years later the picture was more mixed. Farmland had dropped to 30% and forest to 18%. Housing had climbed to 28%, almost matching farmland, and industry had risen to 14%, close to three times its earlier share. Unused land edged up from 7% to 10%. The island therefore shifted from overwhelmingly rural land cover towards a much larger residential and industrial footprint. Unused land rose only slightly, so the lost farmland and forest were mostly built on rather than left empty.",
+    patterns: [
+      { en: "Overall, farmland and forest contracted, while housing and industry expanded.", zh: "总览用两组相反的变化概括五个扇区。" },
+      { en: "Together they covered four-fifths of the land.", zh: "可以把两个大扇区加在一起，但要加对。" },
+      { en: "Housing climbed to 28%, almost matching farmland.", zh: "almost matching 用来写两个接近的比例。" },
+      { en: "Industry rose to close to three times its earlier share.", zh: "倍数只在很好算时使用。" },
+      { en: "The island shifted from rural land cover towards housing and industry.", zh: "最后一句用 shifted from ... towards ... 收束。" }
+    ],
+    lexis: [
+      { en: "land use", zh: "土地用途", ex: "Five land uses are compared." },
+      { en: "occupy", zh: "占据", ex: "Farmland occupied 55% of the island." },
+      { en: "contract", zh: "收缩", ex: "Forest contracted from 25% to 18%." },
+      { en: "expand", zh: "扩大", ex: "Housing expanded to 28%." },
+      { en: "respectively", zh: "分别是", ex: "The shares were 8%, 7% and 5% respectively." },
+      { en: "dominant", zh: "占主导的", ex: "Farmland was no longer dominant by a wide margin." },
+      { en: "edge up", zh: "小幅上升", ex: "Unused land edged up to 10%." },
+      { en: "footprint", zh: "占地规模", ex: "The industrial footprint was larger." }
+    ],
+    coverage: [
+      { label: "农田", terms: ["farmland", "farm"] },
+      { label: "森林", terms: ["forest"] },
+      { label: "住房", terms: ["housing", "residential"] },
+      { label: "工业", terms: ["industry", "industrial"] },
+      { label: "两年", terms: ["1995", "2025"] },
+      { label: "主要数字", terms: ["55", "30", "28"] }
+    ]
+  },
+  {
+    id: "t1-table-classes",
+    task: 1,
+    type: "table",
+    typeLabel: "表格",
+    title: "埃尔威克学院的晚间课程",
+    minutes: 20,
+    minWords: 150,
+    timeAdvice: "You should spend about 20 minutes on this task.",
+    prompt: "The table below shows the number of adults who enrolled in four evening classes at Elwick Community College in 2019 and 2025.",
+    instruction: "Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    image: "images/t1-table-classes.svg",
+    alt: "Table of enrolments in four evening classes at Elwick Community College in 2019 and 2025",
+    approach: "表格题同样要总览，不要按格子从左到右念完。\n\n四门课：烹饪 240 到 310，基础编程 90 到 420，外语 380 到 290，汽车保养 150 到 130。最突出的是编程，从最少变成最多，大约变成原先的四倍多。外语从第一掉到第二。烹饪上升，汽车保养小幅下降，是唯一持续偏低且下降的课。\n\n总览就写：一门课暴增并成为最大项，外语下降但仍然可观，汽车保养变化最小。主体一段写上升的两门，一段写下降的两门。可以算变化量，但算错会扣印象，不确定就直接写 from ... to ...。",
+    band6: "The table shows how many adults enrolled in four evening classes at Elwick Community College in 2019 and 2025.\n\nOverall, basic coding became much more popular and was the largest class in 2025. Foreign languages became smaller but stayed high. Cookery increased, while car maintenance decreased a little.\n\nIn 2019, foreign languages had the most students, at 380. Cookery had 240, car maintenance had 150, and basic coding had only 90. By 2025, basic coding had risen to 420. This was the biggest change in the table. Cookery also rose, from 240 to 310.\n\nForeign languages fell from 380 to 290. Car maintenance fell from 150 to 130. So two classes grew and two classes shrank. In 2025, coding was first and car maintenance was last. The rise in coding, from 90 to 420, was larger than the changes in the other three classes combined. Foreign languages remained popular, but they were no longer the biggest class.",
+    bandHigh: "The table compares adult enrolments on four evening courses at Elwick Community College in 2019 and 2025.\n\nOverall, basic coding grew more than fourfold and replaced foreign languages as the largest class. Cookery also expanded, whereas foreign languages and car maintenance both declined, the latter only slightly.\n\nCoding started from the lowest base, just 90 students, and reached 420, an increase of 330. Cookery rose more moderately, from 240 to 310. These were the only two courses to gain students.\n\nForeign languages moved in the other direction, from 380 enrolments to 290, but remained the second most popular option. Car maintenance slipped from 150 to 130 and was the smallest class in 2025. The college's evening programme therefore shifted towards computing, while the more traditional language class, though smaller than before, still attracted well over twice as many students as car maintenance. Cookery's gain was solid, but it did not match the change in coding.",
+    patterns: [
+      { en: "Overall, A grew sharply and replaced B as the largest category.", zh: "表格总览写谁变成第一，以及谁下降。" },
+      { en: "A started from the lowest base and reached X.", zh: "起点很低又变成最高时，用 lowest base。" },
+      { en: "These were the only two categories to gain.", zh: "先分组：上升的放一起，下降的放一起。" },
+      { en: "B moved in the other direction, from X to Y.", zh: "转向下降的项目。" },
+      { en: "A was still well over twice as large as C.", zh: "结尾可以做一项倍数比较，前提是算得对。" }
+    ],
+    lexis: [
+      { en: "enrolment", zh: "注册人数", ex: "Enrolments in coding reached 420." },
+      { en: "fourfold", zh: "四倍", ex: "Coding grew more than fourfold." },
+      { en: "replace", zh: "取代", ex: "Coding replaced languages as the largest class." },
+      { en: "moderately", zh: "以中等幅度", ex: "Cookery rose more moderately." },
+      { en: "decline", zh: "下降", ex: "Car maintenance declined slightly." },
+      { en: "slip", zh: "小幅下降", ex: "Numbers slipped from 150 to 130." },
+      { en: "the lowest base", zh: "最低的起点", ex: "Coding started from the lowest base." },
+      { en: "attract", zh: "吸引到", ex: "Languages still attracted 290 students." }
+    ],
+    coverage: [
+      { label: "编程课", terms: ["coding", "computing"] },
+      { label: "外语", terms: ["language", "languages"] },
+      { label: "烹饪", terms: ["cookery", "cooking"] },
+      { label: "汽车保养", terms: ["car", "maintenance"] },
+      { label: "最大变化", terms: ["420", "90", "fourfold", "biggest"] }
+    ]
+  },
+  {
+    id: "t1-table-costs",
+    task: 1,
+    type: "table",
+    typeLabel: "表格",
+    title: "埃尔姆斯沃思：四种职业的月支出",
+    minutes: 20,
+    minWords: 150,
+    timeAdvice: "You should spend about 20 minutes on this task.",
+    prompt: "The table below shows the average monthly rent, commuting cost and home broadband bill, in dollars, for people in four occupations in the city of Elmsworth in 2025.",
+    instruction: "Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    image: "images/t1-table-costs.svg",
+    alt: "Table of monthly rent, commuting and broadband costs for four occupations in Elmsworth in 2025",
+    approach: "这是同一年的对比，不是趋势。三列里房租远大于另外两项，总览先说房租拉开差距，通勤和宽带的差别小得多。\n\n房租：软件开发 1,450，小学教师 1,100，护士 980，店员 820。通勤几乎相反：护士 75 最高，店员 60，教师 55，开发人员 40 最低。宽带大家都很接近，28 到 35 美元，开发人员 35，护士 32，教师 30，店员 28。\n\n一段专写房租，一段把通勤和宽带放在一起，因为这两列数值小。可以提一句：房租最高的人通勤最低。不要把三列加总，除非你想比较总支出且加法仔细。",
+    band6: "The table compares average monthly rent, commuting costs and broadband bills for four jobs in Elmsworth in 2025. All figures are in dollars.\n\nOverall, rent was much higher than the other two costs for every job. Software developers paid the most rent but the least for commuting. Broadband bills were similar for all four groups.\n\nSoftware developers paid 1,450 dollars in rent. Primary teachers paid 1,100, nurses paid 980, and shop assistants paid 820. The gap between developers and shop assistants was more than 600 dollars.\n\nCommuting showed a different pattern. Nurses spent 75 dollars, shop assistants 60, teachers 55, and developers only 40. Broadband was 35 dollars for developers, 32 for nurses, 30 for teachers and 28 for shop assistants. So the main difference between these jobs was rent, not the smaller bills. A developer paying 1,450 in rent spent less on commuting than a nurse, whose rent was 980 but whose travel cost was 75.",
+    bandHigh: "The table gives the average monthly rent, commuting cost and home broadband bill, in dollars, for four occupations in Elmsworth in 2025.\n\nOverall, rent accounted for by far the largest outgoing and varied widely by job, whereas broadband barely differed. Commuting sat between the two: the amounts were modest, but the ranking was almost the reverse of the ranking for rent.\n\nDevelopers paid 1,450 in rent, followed by primary teachers at 1,100, nurses at 980 and shop assistants at 820. The highest rent was therefore several hundred dollars above the lowest.\n\nTravel costs ran the other way. Nurses spent 75, shop assistants 60 and teachers 55, while developers, who paid the most rent, spent only 40 on commuting. Broadband bills were clustered tightly, from 35 for developers and 32 for nurses to 30 for teachers and 28 for shop assistants. Housing, not connectivity, is what separated these households. Broadband differed by only a few dollars, from 28 to 35, so it barely changed the comparison.",
+    patterns: [
+      { en: "Overall, rent varied widely, whereas broadband barely differed.", zh: "三列数据先判断哪一列差距大。" },
+      { en: "The ranking for commuting was almost the reverse of the ranking for rent.", zh: "顺序相反时用 the reverse。" },
+      { en: "A was followed by B at X, C at Y and D at Z.", zh: "从高到低排一条，避免四句一样的 paid。" },
+      { en: "Travel costs ran the other way.", zh: "转到相反的那一列。" },
+      { en: "The bills were clustered tightly, from X to Y.", zh: "数字很接近时用 clustered，不要夸大差别。" }
+    ],
+    lexis: [
+      { en: "occupation", zh: "职业", ex: "Costs are shown for four occupations." },
+      { en: "outgoing", zh: "开支", ex: "Rent was the largest outgoing." },
+      { en: "vary widely", zh: "差别很大", ex: "Rent varied widely by job." },
+      { en: "barely", zh: "几乎不", ex: "Broadband barely differed." },
+      { en: "the reverse", zh: "相反的顺序", ex: "Commuting showed the reverse ranking." },
+      { en: "modest", zh: "金额不大的", ex: "Commuting costs were modest." },
+      { en: "clustered", zh: "聚集在一个小范围", ex: "Broadband bills were clustered between 28 and 35." },
+      { en: "several hundred", zh: "几百", ex: "The gap was several hundred dollars." }
+    ],
+    coverage: [
+      { label: "房租", terms: ["rent"] },
+      { label: "通勤", terms: ["commut"] },
+      { label: "宽带", terms: ["broadband"] },
+      { label: "职业对比", terms: ["developer", "nurse", "teacher", "shop"] },
+      { label: "房租最高", terms: ["1,450", "1450"] },
+      { label: "通勤相反", terms: ["40", "75", "reverse", "least", "lowest"] }
+    ]
+  },
+  {
+    id: "t1-process-compost",
+    task: 1,
+    type: "process",
+    typeLabel: "流程图",
+    title: "食堂厨余做成花园堆肥",
+    minutes: 20,
+    minWords: 150,
+    timeAdvice: "You should spend about 20 minutes on this task.",
+    prompt: "The diagram below shows how food waste from a university cafeteria is turned into compost for the campus garden.",
+    instruction: "Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    image: "images/t1-process-compost.svg",
+    alt: "Process diagram showing how cafeteria food waste becomes compost for a campus garden",
+    approach: "流程图按箭头顺序写，用被动语态。总览先说起点和终点，并点出有一个分支：不能堆肥的东西送去 general waste，不进入后面的步骤。\n\n顺序是：食堂收集厨余；挑出塑料、金属和玻璃；与干树叶和碎纸混合；放进 aerated bins；每周翻动一次，持续 eight weeks；过筛 sieved；最后铺到校园花园。\n\n不要漏掉分支，也不要加入图上没有的温度或细菌名称。段落可以是：总览，前半（收集到入箱），后半（翻堆、过筛、使用）。时态用一般现在时。",
+    band6: "The diagram shows how a university turns food waste from its cafeteria into compost for the campus garden.\n\nOverall, there are seven main stages, beginning with collection and ending in the garden. At the second stage, some material is removed and does not continue through the process.\n\nFirst, food scraps are collected from the cafeteria. Then plastic, metal and glass are removed, and these items go to general waste. The remaining scraps are mixed with dry leaves and shredded paper. After that, the mixture is placed in aerated bins.\n\nNext, the bins are turned once a week for eight weeks. The compost is then sieved. Finally, the finished compost is spread on the campus garden. The process therefore changes food waste into something the garden can use, while the materials that cannot be composted leave the system early. The long stage is the eight weeks of turning, after the waste has already been sorted and mixed.",
+    bandHigh: "The diagram illustrates the stages by which food waste from a university cafeteria becomes compost for the campus garden.\n\nOverall, the material passes through seven stages, from collection to spreading. There is one branch: items that cannot be composted are taken out early and sent to general waste, while the rest continues to the bins.\n\nFood scraps are first collected from the cafeteria. Plastic, metal and glass are then removed. The scraps that remain are mixed with dry leaves and shredded paper, which adds drier material before the mixture is placed in aerated bins.\n\nThe bins are turned once a week for eight weeks. Once that period is over, the compost is sieved, and only the finished compost is spread on the campus garden. The diagram therefore shows a closed use of suitable food waste, with unsuitable items diverted before the longer composting stage begins. Only the sieved compost reaches the campus garden at the end.",
+    patterns: [
+      { en: "Overall, there are seven stages, from collection to spreading, with one branch.", zh: "流程图总览写阶段数、起点终点和有没有分支。" },
+      { en: "A is first collected. B is then removed.", zh: "被动语态加 first / then，按箭头走。" },
+      { en: "Items that cannot be composted are sent to general waste.", zh: "分支单独写清楚，说明它不再进入下一步。" },
+      { en: "Once that period is over, the compost is sieved.", zh: "时间条件用 once，避免每句都用 then。" },
+      { en: "The rest of the material continues to the next stage.", zh: "用 the rest 把主流程和分支分开。" }
+    ],
+    lexis: [
+      { en: "food scraps", zh: "厨余碎料", ex: "Food scraps are collected from the cafeteria." },
+      { en: "remove", zh: "剔除", ex: "Glass and metal are removed." },
+      { en: "general waste", zh: "一般垃圾", ex: "Removed items go to general waste." },
+      { en: "shredded", zh: "切碎的", ex: "The scraps are mixed with shredded paper." },
+      { en: "aerated bins", zh: "通风的堆肥箱", ex: "The mixture is placed in aerated bins." },
+      { en: "turn", zh: "翻动", ex: "The bins are turned once a week." },
+      { en: "sieve", zh: "过筛", ex: "The compost is sieved." },
+      { en: "spread", zh: "铺开施用", ex: "Finished compost is spread on the garden." }
+    ],
+    coverage: [
+      { label: "食堂厨余", terms: ["cafeteria", "food"] },
+      { label: "剔除杂质", terms: ["plastic", "glass", "removed", "remove"] },
+      { label: "一般垃圾这一支", terms: ["general waste", "waste"] },
+      { label: "混合与入箱", terms: ["leaves", "aerated", "bins", "paper"] },
+      { label: "八周翻堆", terms: ["eight weeks", "week", "turned"] },
+      { label: "过筛后用于花园", terms: ["sieved", "sieve", "garden"] }
+    ]
+  },
+  {
+    id: "t1-process-rain",
+    task: 1,
+    type: "process",
+    typeLabel: "流程图",
+    title: "校园屋顶雨水灌溉",
+    minutes: 20,
+    minWords: 150,
+    timeAdvice: "You should spend about 20 minutes on this task.",
+    prompt: "The diagram below shows how a school collects rainwater from its roof and uses it to water the school garden.",
+    instruction: "Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    image: "images/t1-process-rain.svg",
+    alt: "Process diagram of a school rainwater system from the roof to garden drip irrigation",
+    approach: "这也是线性流程加一个小分支。雨水不能说成自来水。顺序：雨落在屋顶；流入 gutters；经过 leaf filter；树叶和泥沙进 waste bin；过滤后的水进入 storage tank；水泵打进管道；drip lines 灌溉花园。\n\n总览用一句话把屋顶和花园连起来，并说明过滤器会把杂物分出去。后面按被动语态写。水泵和滴灌不要合并成一句带过，它们是最后两个不同步骤。\n\n没有水量数据，不要编“可以节省多少水”。",
+    band6: "The diagram shows how a school collects rainwater from the roof and uses it in the school garden.\n\nOverall, rainwater moves from the roof to the garden in six main steps. A filter removes leaves and grit, and those materials go to a waste bin instead of the tank.\n\nFirst, rain falls on the school roof. The water then runs into the gutters. Next, it passes through a leaf filter. The leaves and grit are caught and go to a waste bin. The filtered water enters a storage tank.\n\nAfter that, a pump sends the water through pipes. Finally, drip lines irrigate the school garden. In this way, water from the roof is stored and then used on the garden, while the solid waste is taken out at the filter. The pump and the drip lines are separate final steps, so the stored water is not sent to the garden until it is needed.",
+    bandHigh: "The diagram shows the route by which rainwater is collected from a school roof and reused on the school garden.\n\nOverall, water travels through six stages, from the roof to drip irrigation. At the third stage a leaf filter diverts debris to a waste bin, so only filtered water continues into storage.\n\nRain falls on the roof and runs into the gutters. It then passes through a leaf filter, which catches leaves and grit. Those solids go to a waste bin, whereas the water that gets through the filter enters a storage tank.\n\nFrom the tank, a pump sends water through pipes. In the final stage, drip lines irrigate the garden. The system therefore stores roof water until it is needed and delivers it directly to the soil, after solid debris has been removed. Leaves and grit never enter the storage tank, because the leaf filter sends them to a waste bin instead.",
+    patterns: [
+      { en: "Overall, water travels through six stages, from the roof to the garden.", zh: "先给阶段数和首尾。" },
+      { en: "A filter diverts debris to a waste bin, so only clean water continues.", zh: "分支用 divert / so only 写后果。" },
+      { en: "Rain falls on the roof and runs into the gutters.", zh: "前两步可以并成一句，因为紧密相连。" },
+      { en: "Solids go to a waste bin, whereas the water enters a tank.", zh: "whereas 把分支和主流程对开。" },
+      { en: "In the final stage, drip lines irrigate the garden.", zh: "最后一步单独收住，不要和水泵混在一起。" }
+    ],
+    lexis: [
+      { en: "rainwater", zh: "雨水", ex: "Rainwater is collected from the roof." },
+      { en: "gutter", zh: "檐沟", ex: "Water runs into the gutters." },
+      { en: "leaf filter", zh: "拦叶过滤器", ex: "A leaf filter catches debris." },
+      { en: "grit", zh: "泥沙", ex: "Leaves and grit go to a waste bin." },
+      { en: "storage tank", zh: "储水箱", ex: "Filtered water enters a storage tank." },
+      { en: "pump", zh: "水泵", ex: "A pump sends water through pipes." },
+      { en: "drip lines", zh: "滴灌管", ex: "Drip lines irrigate the garden." },
+      { en: "divert", zh: "分流走", ex: "The filter diverts solids to a bin." }
+    ],
+    coverage: [
+      { label: "屋顶雨水", terms: ["roof", "rain"] },
+      { label: "檐沟", terms: ["gutter"] },
+      { label: "过滤器与垃圾", terms: ["filter", "waste"] },
+      { label: "储水箱", terms: ["storage tank", "tank"] },
+      { label: "水泵", terms: ["pump"] },
+      { label: "滴灌花园", terms: ["drip", "garden"] }
+    ]
+  },
+  {
+    id: "t1-map-brookham",
+    task: 1,
+    type: "map",
+    typeLabel: "地图",
+    title: "布鲁克汉姆村：2004 与 2024",
+    minutes: 20,
+    minWords: 150,
+    timeAdvice: "You should spend about 20 minutes on this task.",
+    prompt: "The maps below show the riverside village of Brookham in 2004 and 2024.",
+    instruction: "Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    image: "images/t1-map-brookham.svg",
+    alt: "Maps of the riverside village of Brookham in 2004 and 2024",
+    approach: "地图题按“没变的”和“变了的”写，方位用 north、west of High Street 这种说法。图上有指北针，河边在北。\n\n两年都在的：River Ash、桥、High Street、Main Road。这些放在开头或总览的后半句。\n\n变化：村店变成 supermarket；西边 housing 扩大成 new housing；东边大片 woodland 缩小，北段变成 riverside park，并新增一条沿河的 cycle path；Main Road 以南，农田大部分还在，但西南出现 school，东南出现 bus station。\n\n总览不要写八个变化的清单，而是说村庄设施变多，林地和商店的功能都变了，路网本身还在。",
+    band6: "The maps show the village of Brookham in 2004 and 2024. A river runs along the north side.\n\nOverall, the village gained more facilities, but the river, the bridge and the main roads stayed in the same place. Some open land and woodland were replaced by buildings and a park.\n\nIn 2004, River Ash was in the north, with a bridge carrying High Street to the south. Main Road crossed the village from east to west. There was a village shop to the west of High Street and housing below it. Woodland covered a large area to the east, and farmland lay south of Main Road.\n\nBy 2024, the shop had become a supermarket, and the housing was marked as new housing. A cycle path ran beside the river. Part of the woodland had become a riverside park, although a smaller woodland remained. South of Main Road, a school and a bus station had been built, while farmland was still there in the south.",
+    bandHigh: "The maps compare Brookham, a village beside River Ash, in 2004 and 2024.\n\nOverall, the road pattern and the river crossing were unchanged, whereas land to the east of High Street and south of Main Road was reorganised. The village added everyday facilities and lost much of its woodland.\n\nIn 2004 River Ash formed the northern edge, and a bridge linked it to High Street. Main Road ran east to west. West of High Street there was a village shop with housing further south. East of the street, woodland occupied the block down to Main Road, and almost all the land south of that road was farmland.\n\nBy 2024 the shop had been replaced by a supermarket, and the housing was shown as new housing. A cycle path followed the south bank of the river. Most of the former woodland had become a riverside park, with only a smaller patch of woodland left near Main Road. South of the road, a school stood in the west and a bus station in the east, although farmland still covered the southern end of the village.",
+    patterns: [
+      { en: "Overall, the roads and the river were unchanged, whereas the land east of High Street was reorganised.", zh: "总览先写没变的骨架，再写变的区域。" },
+      { en: "West of High Street there was a shop, with housing further south.", zh: "方位加 with，一句话放两个相邻地块。" },
+      { en: "By 2024 the shop had been replaced by a supermarket.", zh: "地图变化常用 had been replaced / converted / built。" },
+      { en: "Only a smaller patch of woodland remained.", zh: "部分保留用 a smaller patch remained。" },
+      { en: "A school stood in the west and a bus station in the east.", zh: "两个新建筑对称着写，避免两句完全一样。" }
+    ],
+    lexis: [
+      { en: "riverside", zh: "河边的", ex: "Brookham is a riverside village." },
+      { en: "unchanged", zh: "没有变化", ex: "The bridge was unchanged." },
+      { en: "to the west of", zh: "在……以西", ex: "The shop was to the west of High Street." },
+      { en: "be replaced by", zh: "被……取代", ex: "The shop was replaced by a supermarket." },
+      { en: "cycle path", zh: "自行车道", ex: "A cycle path followed the river." },
+      { en: "woodland", zh: "林地", ex: "Most of the woodland became a park." },
+      { en: "farmland", zh: "农田", ex: "Farmland still covered the south." },
+      { en: "facility", zh: "设施", ex: "The village gained a school and a bus station." }
+    ],
+    coverage: [
+      { label: "河流与桥", terms: ["River Ash", "river", "bridge"] },
+      { label: "道路还在", terms: ["High Street", "Main Road", "road"] },
+      { label: "商店变超市", terms: ["supermarket", "shop"] },
+      { label: "林地与公园", terms: ["woodland", "park"] },
+      { label: "自行车道", terms: ["cycle path", "cycle"] },
+      { label: "学校、车站和农田", terms: ["school", "bus station", "farmland"] }
+    ]
+  },
+  {
+    id: "t1-map-museum",
+    task: 1,
+    type: "map",
+    typeLabel: "地图",
+    title: "霍姆科学馆一层平面",
+    minutes: 20,
+    minWords: 150,
+    timeAdvice: "You should spend about 20 minutes on this task.",
+    prompt: "The plans below show the ground floor of the Holm Science Museum in 2012 and the same floor after renovation in 2024.",
+    instruction: "Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    image: "images/t1-map-museum.svg",
+    alt: "Floor plans of the Holm Science Museum ground floor in 2012 and 2024",
+    approach: "这是室内平面图，不是城镇地图。北在上方，入口在南。先写建筑外轮廓和入口方位没变，再写房间功能怎么换。\n\n2012：西北 café，东北 toilets，西侧 geology hall，东侧 temporary exhibition，南侧一整条是 ticket desk，入口在楼外南侧正中。\n\n2024：西北改成 interactive lab，café 挪到东北并加大；geology hall 还在西侧但上面让出了实验室；东侧展厅改成 gift shop；南侧拆成三块：西南 toilets，中间 entrance，东南 ticket desk。\n\n总览可以概括成：售票和厕所移到入口附近，东侧从临时展变成商店，西北从餐饮变成实验室，咖啡馆挪到东北。不要建议博物馆应该怎么改。",
+    band6: "The plans show the ground floor of the Holm Science Museum in 2012 and in 2024, after renovation. North is at the top of the plans.\n\nOverall, the entrance stayed on the south side, but several rooms changed their use. The ticket desk and the toilets moved closer to the entrance. A gift shop and an interactive lab were added.\n\nIn 2012, the café was in the north-west and the toilets were in the north-east. The geology hall was on the west side, and a temporary exhibition was on the east side. The ticket desk occupied the whole south side, with the entrance outside the centre of that side.\n\nIn 2024, the north-west room had become an interactive lab, and the café had moved to the north-east and was larger. The geology hall remained on the west, but it was shorter. The temporary exhibition was replaced by a gift shop. Along the south, there were toilets, then the entrance, then the ticket desk.",
+    bandHigh: "The plans compare the ground floor of the Holm Science Museum in 2012 with the renovated floor in 2024.\n\nOverall, the building outline and the southern approach stayed in place, but the interior was rearranged. Visitor services moved beside the entrance, while the north-west corner changed from a café into an interactive lab.\n\nIn 2012 a café occupied the north-west corner and toilets the north-east. A geology hall filled the west side, opposite a temporary exhibition. The entire south side was a ticket desk, and the entrance sat outside the middle of the south wall.\n\nAfter renovation, the ticket desk had shifted to the south-east, with the entrance between it and a new toilet block in the south-west. The temporary exhibition had been replaced by a gift shop. The geology hall remained on the west but no longer reached the north wall, because an interactive lab had taken the north-west corner. The café had moved to the north-east and extended further south than before. The floor therefore kept its geology display, but gave more space to a hands-on lab, a shop and a clearer entrance.",
+    patterns: [
+      { en: "Overall, the outline stayed in place, but the interior was rearranged.", zh: "室内图先区分外框没变和内部功能变了。" },
+      { en: "In 2012 a café occupied the north-west, and toilets the north-east.", zh: "两个角落可以并列，省掉重复的 there was。" },
+      { en: "The ticket desk had shifted to the south-east.", zh: "位置移动用 shift / move，功能替换用 replace。" },
+      { en: "A remained, but it no longer reached the north wall.", zh: "同一功能还在、面积变了，要写清楚变小的方向。" },
+      { en: "B had been replaced by C.", zh: "展厅改商店用 replace，不要只写 there is a shop。" }
+    ],
+    lexis: [
+      { en: "ground floor", zh: "一层", ex: "The plans show the ground floor." },
+      { en: "renovation", zh: "改造", ex: "The floor was shown after renovation." },
+      { en: "north-west", zh: "西北", ex: "The lab is in the north-west corner." },
+      { en: "occupy", zh: "占用", ex: "A café occupied the north-west." },
+      { en: "ticket desk", zh: "售票处", ex: "The ticket desk shifted to the south-east." },
+      { en: "temporary exhibition", zh: "临时展览", ex: "The temporary exhibition became a gift shop." },
+      { en: "be replaced by", zh: "被改成", ex: "The exhibition was replaced by a gift shop." },
+      { en: "interactive lab", zh: "互动实验室", ex: "An interactive lab took the north-west corner." }
+    ],
+    coverage: [
+      { label: "地质展厅", terms: ["geology"] },
+      { label: "咖啡馆", terms: ["café", "cafe"] },
+      { label: "售票处", terms: ["ticket desk", "ticket"] },
+      { label: "厕所", terms: ["toilet"] },
+      { label: "互动实验室", terms: ["interactive"] },
+      { label: "礼品商店或临时展", terms: ["gift shop", "temporary"] }
+    ]
+  }
+];

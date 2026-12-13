@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="520" viewBox="0 0 780 520" role="img">
+<title>Land use on Greenacre Island</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#1f2937">
+<text x="390" y="28" text-anchor="middle" font-size="16" font-weight="700">Land use on Greenacre Island</text>
+<text x="168" y="58" text-anchor="middle" font-size="16" font-weight="700">1995</text>
+<path d="M 168 176 L 168 74 A 102 102 0 1 1 136.48026657375533 273.0077646621056 Z" fill="#65a30d" stroke="#ffffff" stroke-width="2"/>
+<text x="230.4614106592365" y="189.8929155691442" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">55%</text>
+<path d="M 168 176 L 136.48026657375533 273.0077646621056 A 102 102 0 0 1 70.99223533789434 144.48026657375533 Z" fill="#166534" stroke="#ffffff" stroke-width="2"/>
+<text x="111.6527474103276" y="208.71035920352892" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">25%</text>
+<path d="M 168 176 L 70.99223533789434 144.48026657375533 A 102 102 0 0 1 98.17619519527379 101.64520000301599 Z" fill="#d97706" stroke="#ffffff" stroke-width="2"/>
+<path d="M 168 176 L 98.17619519527379 101.64520000301599 A 102 102 0 0 1 124.57051226036265 83.70764064846598 Z" fill="#475569" stroke="#ffffff" stroke-width="2"/>
+<path d="M 168 176 L 124.57051226036265 83.70764064846598 A 102 102 0 0 1 168.00000000000009 74 Z" fill="#a8a29e" stroke="#ffffff" stroke-width="2"/>
+<rect x="98" y="318" width="14" height="14" fill="#65a30d"/>
+<text x="120" y="330" font-size="14">Farmland  55%</text>
+<rect x="98" y="346" width="14" height="14" fill="#166534"/>
+<text x="120" y="358" font-size="14">Forest  25%</text>
+<rect x="98" y="374" width="14" height="14" fill="#d97706"/>
+<text x="120" y="386" font-size="14">Housing  8%</text>
+<rect x="98" y="402" width="14" height="14" fill="#475569"/>
+<text x="120" y="414" font-size="14">Industry  5%</text>
+<rect x="98" y="430" width="14" height="14" fill="#a8a29e"/>
+<text x="120" y="442" font-size="14">Unused  7%</text>
+<text x="568" y="58" text-anchor="middle" font-size="16" font-weight="700">2025</text>
+<path d="M 568 176 L 568 74 A 102 102 0 0 1 665.0077646621056 207.51973342624464 Z" fill="#65a30d" stroke="#ffffff" stroke-width="2"/>
+<text x="619.1622347242717" y="142.828460645024" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">30%</text>
+<path d="M 568 176 L 665.0077646621056 207.51973342624464 A 102 102 0 0 1 580.7839898235591 277.19569953407677 Z" fill="#166534" stroke="#ffffff" stroke-width="2"/>
+<text x="608.3106931117071" y="228.72725747314092" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">18%</text>
+<path d="M 568 176 L 580.7839898235591 277.19569953407677 A 102 102 0 0 1 466.2012737003163 169.59536700801 Z" fill="#d97706" stroke="#ffffff" stroke-width="2"/>
+<text x="524.7092410210697" y="226.09997599813005" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">28%</text>
+<path d="M 568 176 L 466.2012737003163 169.59536700801 A 102 102 0 0 1 508.0459042661678 93.48026657375532 Z" fill="#475569" stroke="#ffffff" stroke-width="2"/>
+<text x="512.5823655540261" y="149.5338976498075" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">14%</text>
+<path d="M 568 176 L 508.0459042661678 93.48026657375532 A 102 102 0 0 1 568.0000000000001 74 Z" fill="#a8a29e" stroke="#ffffff" stroke-width="2"/>
+<rect x="498" y="318" width="14" height="14" fill="#65a30d"/>
+<text x="520" y="330" font-size="14">Farmland  30%</text>
+<rect x="498" y="346" width="14" height="14" fill="#166534"/>
+<text x="520" y="358" font-size="14">Forest  18%</text>
+<rect x="498" y="374" width="14" height="14" fill="#d97706"/>
+<text x="520" y="386" font-size="14">Housing  28%</text>
+<rect x="498" y="402" width="14" height="14" fill="#475569"/>
+<text x="520" y="414" font-size="14">Industry  14%</text>
+<rect x="498" y="430" width="14" height="14" fill="#a8a29e"/>
+<text x="520" y="442" font-size="14">Unused  10%</text>
+<text x="390" y="508" text-anchor="middle" font-size="12" fill="#64748b">Figures are percentages of the total.</text>
+</g>
+</svg>
